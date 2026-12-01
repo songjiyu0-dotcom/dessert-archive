@@ -1,0 +1,34 @@
+[
+    {
+        "id": 1,
+        "name": "딸기 생크림 케이크",
+        "category": "케이크",
+        "description": "부드러운 생크림과 신선한 딸기가 어우러진 달콤한 케이크입니다.",
+        "ingredients": ["딸기", "밀가루", "달걀", "생크림"],
+        "image": "images/strawberry-cake.jpg"
+    },
+    {
+        "id": 2,
+        "name": "초콜릿 브라우니",
+        "category": "구움과자",
+        "description": "진한 초콜릿의 풍미와 꾸덕꾸덕한 식감이 매력적인 브라우니입니다.",
+        "ingredients": ["초콜릿", "버터", "밀가루", "달걀"],
+        "image": "images/brownie.jpg"
+    },
+    {
+        "id": 3,
+        "name": "마카롱",
+        "category": "쿠키",
+        "description": "알록달록한 색감과 달콤한 필링이 특징인 프랑스식 디저트입니다.",
+        "ingredients": ["아몬드 가루", "설탕", "달걀흰자"],
+        "image": "images/macaron.jpg"
+    },
+    {
+        "id": 4,
+        "name": "티라미수",
+        "category": "케이크",
+        "description": "커피의 쌉싸름한 맛과 부드러운 마스카포네 크림이 조화를 이루는 이탈리아 디저트입니다.",
+        "ingredients": ["마스카포네 치즈", "커피", "레이디핑거", "코코아 가루"],
+        "image": "images/tiramisu.jpg"
+    }
+]

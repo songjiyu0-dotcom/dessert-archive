@@ -1,0 +1,41 @@
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recipe | Dessert Archive</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <h1>DESSERT ARCHIVE</h1>
+
+    <nav>
+        <a href="index.html">HOME</a>
+        <a href="gallery.html">RECIPE</a>
+        <a href="tools.html">BAKING TOOLS</a>
+        <a href="about.html">ABOUT</a>
+    </nav>
+
+    <section class="gallery">
+        <h2>Our Dessert Collection</h2>
+        <p class="gallery-description">
+            Discover delicious desserts and their recipes.
+        </p>
+
+        <div id="dessert-list" class="dessert-list">
+            <!-- 디저트 데이터가 여기에 표시됩니다. -->
+        </div>
+
+        <!-- 디저트 상세 정보 팝업 -->
+        <div id="dessert-modal" class="dessert-modal">
+             <div class="modal-content">
+                  <button id="close-modal" class="close-modal">×</button>
+                  <div id="modal-detail"></div>
+             </div>
+        </div>
+    </section>
+
+    <script src="js/gallery.js"></script>
+</body>
+</html>
