@@ -8,15 +8,29 @@
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    <h1>DESSERT ARCHIVE</h1>
+    <header class="home-header">
+    <div class="home-logo">
+        <h1>DESSERT ARCHIVE</h1>
+        <p>A little archive of sweet moments.</p>
+    </div>
 
-    <nav>
+    <nav class="home-nav">
         <a href="index.html">HOME</a>
         <a href="gallery.html">RECIPE</a>
-        <a href="tools.html">BAKING TOOLS</a>
+        <a href="tools.html" class="current">BAKING TOOLS</a>
         <a href="about.html">ABOUT</a>
     </nav>
-
+</header>
+    <!-- 베이킹 도구 소개 영역 -->
+    <section class="tools-hero">
+        <p class="tools-hero-label">YOUR BAKING COMPANION</p>
+        <h2>Make Baking Easier</h2>
+        <p>
+            베이킹에 필요한 도구를 한곳에서 편리하게 사용해 보세요.<br>
+            시간을 관리하고, 재료를 계량하고, 준비물을 확인할 수 있습니다.
+        </p>
+    </section>
+    <!-- 베이킹 타이머 -->
     <section class="timer-section">
         <h2>Baking Timer</h2>
         <p>Set your time and enjoy baking!</p>
@@ -37,6 +51,92 @@
         </div>
     </section>
 
+    <!-- 계량 단위 변환기 -->
+    <section class="converter-section">
+        <p class="tools-label">BAKING HELPER</p>
+        <h2>Unit Converter</h2>
+        <p>베이킹 재료의 무게를 컵과 그램 단위로 변환해 보세요.</p>
+
+        <div class="converter-box">
+            <label for="ingredient">재료 선택</label>
+            <select id="ingredient">
+                <option value="flour">밀가루</option>
+                <option value="sugar">설탕</option>
+                <option value="butter">버터</option>
+                <option value="cocoa">코코아 파우더</option>
+                <option value="milk">우유</option>
+            </select>
+
+            <label for="grams">무게 입력 (g)</label>
+            <input type="number" id="grams" placeholder="예: 100" min="0">
+
+            <button id="convert-btn">CONVERT</button>
+
+            <div id="conversion-result">
+                변환 결과가 여기에 표시됩니다.
+            </div>
+        </div>
+    </section>
+
+    <!-- 베이킹 준비 체크리스트 -->
+    <section class="checklist-section">
+        <p class="tools-label">READY TO BAKE?</p>
+        <h2>Baking Checklist</h2>
+        <p>베이킹을 시작하기 전 필요한 준비물을 확인해 보세요.</p>
+
+        <div class="checklist-box">
+            <div class="checklist-progress">
+                <span>준비 진행률</span>
+                <strong id="progress-text">0 / 6 완료</strong>
+            </div>
+
+            <div class="progress-bar">
+                <div id="progress-fill"></div>
+            </div>
+
+            <div id="checklist-items">
+                <label class="checklist-item">
+                    <input type="checkbox" class="prep-check">
+                    오븐 예열하기
+                </label>
+
+                <label class="checklist-item">
+                    <input type="checkbox" class="prep-check">
+                    밀가루 계량하기
+                </label>
+
+                <label class="checklist-item">
+                    <input type="checkbox" class="prep-check">
+                    설탕 계량하기
+                </label>
+
+                <label class="checklist-item">
+                    <input type="checkbox" class="prep-check">
+                    버터 준비하기
+                </label>
+
+                <label class="checklist-item">
+                    <input type="checkbox" class="prep-check">
+                    달걀 준비하기
+                </label>
+
+                <label class="checklist-item">
+                    <input type="checkbox" class="prep-check">
+                    베이킹 도구 준비하기
+                </label>
+            </div>
+
+            <button id="reset-checklist">RESET CHECKLIST</button>
+        </div>
+    </section>
+
+
     <script src="js/timer.js"></script>
+    <script src="js/converter.js"></script>
+    <script src="js/checklist.js"></script>
+    <footer class="home-footer">
+    <p>DESSERT ARCHIVE</p>
+    <span>Made with sweetness ♡</span>
+</footer>
 </body>
 </html>

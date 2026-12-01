@@ -7,53 +7,138 @@
     <title>About | Dessert Archive</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
-<body>
-    <h1>DESSERT ARCHIVE</h1>
+<body class="about-page">
 
-    <nav>
-        <a href="index.html">HOME</a>
-        <a href="gallery.html">RECIPE</a>
-        <a href="tools.html">BAKING TOOLS</a>
-        <a href="about.html">ABOUT</a>
-    </nav>
+    <!-- 상단 헤더 -->
+    <header class="home-header">
+        <div class="home-logo">
+            <h1>DESSERT ARCHIVE</h1>
+            <p>A little archive of sweet moments.</p>
+        </div>
 
-    <section class="about-section">
-        <p class="about-label">ABOUT OUR ARCHIVE</p>
-        <h2>Sweet Moments, Saved Here</h2>
+        <nav class="home-nav">
+            <a href="index.html">HOME</a>
+            <a href="gallery.html">RECIPE</a>
+            <a href="tools.html">BAKING TOOLS</a>
+            <a href="about.html" class="current">ABOUT</a>
+        </nav>
+    </header>
 
-        <p class="about-intro">
-            Dessert Archive는 다양한 디저트와 레시피를 한곳에 기록하고
-            편리하게 살펴볼 수 있도록 만든 작은 디저트 아카이브입니다.
+    <!-- ABOUT 소개 -->
+    <section class="about-hero">
+        <p>THE STORY OF OUR ARCHIVE</p>
+        <h2>Sweet Moments,<br>Saved Here.</h2>
+        <span>
+            달콤한 순간을 기록하고, 나만의 디저트를 발견하는 공간
+        </span>
+    </section>
+
+    <!-- 프로젝트 소개 -->
+    <section class="about-story">
+        <p class="about-small-label">OUR STORY</p>
+        <h2>A Place for Sweet Memories</h2>
+        <p>
+            Dessert Archive는 다양한 디저트와 레시피를 한곳에 모아
+            기록하고 탐색할 수 있도록 만든 작은 디저트 아카이브입니다.
+            좋아하는 디저트의 사진과 정보, 재료와 만드는 방법을
+            편리하게 확인할 수 있도록 구성했습니다.
         </p>
+    </section>
 
-        <div class="about-card">
-            <h3>OUR PURPOSE</h3>
-            <p>
-                좋아하는 디저트의 사진과 정보, 재료를 정리하여
-                언제든지 쉽게 찾아볼 수 있는 공간을 만들고자 했습니다.
-            </p>
+    <!-- 주요 기능 -->
+    <section class="about-features">
+        <div class="about-section-heading">
+            <p class="about-small-label">WHAT WE OFFER</p>
+            <h2>Explore Our Features</h2>
+            <span>디저트 아카이브의 주요 기능을 소개합니다.</span>
         </div>
 
-        <div class="about-card">
-            <h3>MAIN FEATURES</h3>
-            <p>
-                RECIPE에서는 다양한 디저트와 재료 정보를 확인할 수 있으며,
-                카테고리별로 원하는 디저트를 찾아볼 수 있습니다.
-            </p>
-            <p>
-                BAKING TOOLS에서는 베이킹에 필요한 시간을 설정하고
-                타이머를 사용할 수 있습니다.
-            </p>
-        </div>
+        <div class="about-feature-grid">
+            <div class="about-feature-card">
+                <span class="about-feature-number">01</span>
+                <div class="about-feature-icon">♡</div>
+                <h3>RECIPE COLLECTION</h3>
+                <p>
+                    다양한 디저트의 사진과 재료, 조리 시간,
+                    만드는 방법을 한곳에서 확인할 수 있습니다.
+                </p>
+            </div>
 
-        <div class="about-card">
-            <h3>HOW TO USE</h3>
-            <p>
-                상단 메뉴에서 원하는 페이지를 선택하세요.
-                RECIPE에서 디저트 카드를 클릭하면 상세 정보를 확인할 수 있고,
-                BAKING TOOLS에서 원하는 시간을 설정해 타이머를 사용할 수 있습니다.
-            </p>
+            <div class="about-feature-card">
+                <span class="about-feature-number">02</span>
+                <div class="about-feature-icon">♥</div>
+                <h3>MY FAVORITES</h3>
+                <p>
+                    마음에 드는 디저트를 즐겨찾기에 저장하고
+                    원하는 레시피를 다시 찾아볼 수 있습니다.
+                </p>
+            </div>
+
+            <div class="about-feature-card">
+                <span class="about-feature-number">03</span>
+                <div class="about-feature-icon">◷</div>
+                <h3>BAKING TIMER</h3>
+                <p>
+                    베이킹에 필요한 시간을 직접 설정하고
+                    시작, 일시정지, 초기화 기능을 사용할 수 있습니다.
+                </p>
+            </div>
+
+            <div class="about-feature-card">
+                <span class="about-feature-number">04</span>
+                <div class="about-feature-icon">✧</div>
+                <h3>BAKING HELPER</h3>
+                <p>
+                    재료의 무게를 컵 단위로 변환하고
+                    베이킹 준비 체크리스트를 활용할 수 있습니다.
+                </p>
+            </div>
         </div>
     </section>
+
+    <!-- 이용 방법 -->
+    <section class="about-howto">
+        <p class="about-small-label">HOW TO USE</p>
+        <h2>Start Your Sweet Journey</h2>
+
+        <div class="about-steps">
+            <div class="about-step">
+                <span>01</span>
+                <div>
+                    <h3>DISCOVER</h3>
+                    <p>RECIPE 메뉴에서 다양한 디저트를 둘러보세요.</p>
+                </div>
+            </div>
+
+            <div class="about-step">
+                <span>02</span>
+                <div>
+                    <h3>SAVE</h3>
+                    <p>마음에 드는 디저트를 즐겨찾기에 저장하세요.</p>
+                </div>
+            </div>
+
+            <div class="about-step">
+                <span>03</span>
+                <div>
+                    <h3>BAKE</h3>
+                    <p>BAKING TOOLS를 활용해 즐겁게 베이킹을 시작하세요.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 마무리 -->
+    <section class="about-bottom">
+        <p>A LITTLE ARCHIVE OF SWEET MOMENTS</p>
+        <h2>Every Dessert Has a Story.</h2>
+        <span>당신의 달콤한 순간을 이곳에 기록해 보세요.</span>
+    </section>
+
+    <footer class="home-footer">
+        <p>DESSERT ARCHIVE</p>
+        <span>Made with sweetness ♡</span>
+    </footer>
+
 </body>
 </html>

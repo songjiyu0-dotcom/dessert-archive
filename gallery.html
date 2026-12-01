@@ -7,40 +7,87 @@
     <title>Recipe | Dessert Archive</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
-<body>
-    <h1>DESSERT ARCHIVE</h1>
+<body class="recipe-page">
 
-    <nav>
-        <a href="index.html">HOME</a>
-        <a href="gallery.html">RECIPE</a>
-        <a href="tools.html">BAKING TOOLS</a>
-        <a href="about.html">ABOUT</a>
-    </nav>
+    <!-- 상단 헤더 -->
+    <header class="home-header">
+        <div class="home-logo">
+            <h1>DESSERT ARCHIVE</h1>
+            <p>A little archive of sweet moments.</p>
+        </div>
 
-    <section class="gallery">
+        <nav class="home-nav">
+            <a href="index.html">HOME</a>
+            <a href="gallery.html" class="current">RECIPE</a>
+            <a href="tools.html">BAKING TOOLS</a>
+            <a href="about.html">ABOUT</a>
+        </nav>
+    </header>
+
+    <!-- 레시피 소개 영역 -->
+    <section class="recipe-hero">
+        <p class="recipe-label">A COLLECTION OF SWEETNESS</p>
         <h2>Our Dessert Collection</h2>
-        <p class="gallery-description">
-            Discover delicious desserts and their recipes.
+        <p>
+            작은 디저트 하나에 담긴 달콤한 순간들,<br>
+            마음에 드는 레시피를 찾아보세요.
         </p>
-        <div class="category-filter">
-    <button class="filter-btn active" data-category="all">전체</button>
-    <button class="filter-btn" data-category="케이크">케이크</button>
-    <button class="filter-btn" data-category="구움과자">구움과자</button>
-    <button class="filter-btn" data-category="쿠키">쿠키</button>
-</div>
+    </section>
 
+    <!-- 디저트 갤러리 -->
+    <section class="gallery">
+
+        <!-- 검색창 -->
+        <div class="search-box">
+            <input
+                type="text"
+                id="dessert-search"
+                placeholder="찾고 싶은 디저트 이름을 입력하세요."
+            >
+            <button id="search-btn">SEARCH</button>
+        </div>
+
+        <!-- 카테고리 필터 -->
+        <div class="category-filter">
+            <button class="filter-btn active" data-category="all">전체</button>
+            <button class="filter-btn" data-category="케이크">케이크</button>
+            <button class="filter-btn" data-category="구움과자">구움과자</button>
+            <button class="filter-btn" data-category="쿠키">쿠키</button>
+            <button id="favorite-filter" class="filter-btn">
+                ♥ 즐겨찾기
+            </button>
+        </div>
+
+        <div class="recipe-list-heading">
+            <p>THE COLLECTION</p>
+            <span>Discover your favorite dessert</span>
+        </div>
+
+        <!-- 디저트 목록 -->
         <div id="dessert-list" class="dessert-list">
-            <!-- 디저트 데이터가 여기에 표시. -->
+            <!-- 디저트 데이터가 여기에 표시됩니다. -->
         </div>
 
         <!-- 디저트 상세 정보 팝업 -->
         <div id="dessert-modal" class="dessert-modal">
-             <div class="modal-content">
-                  <button id="close-modal" class="close-modal">×</button>
-                  <div id="modal-detail"></div>
-             </div>
+            <div class="modal-content">
+                <button id="close-modal" class="close-modal">×</button>
+                <div id="modal-detail"></div>
+            </div>
         </div>
     </section>
+
+    <!-- 하단 문구 -->
+    <section class="recipe-bottom">
+        <p>A LITTLE MOMENT OF SWEETNESS</p>
+        <h2>Find. Bake. Enjoy.</h2>
+        <p>나만의 달콤한 레시피를 발견해 보세요.</p>
+    </section>
+
+    <footer class="home-footer">
+        <p>DESSERT ARCHIVE</p>
+        <span>Made with sweetness ♡</span>
+    </footer>
 
     <script src="js/gallery.js"></script>
 </body>

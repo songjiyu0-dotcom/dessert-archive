@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="ko">
 <head>
@@ -6,24 +7,83 @@
     <title>Dessert Archive</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
-<body>
-    <h1>Dessert Archive</h1>
-    <p>A little archive of sweet moments.</p>
+<body class="home-page">
 
-    <nav>
-        <a href="index.html">HOME</a> |
-        <a href="gallery.html">RECIPE</a>
-        <a href="tools.html">BAKING TOOLS</a>
-        <a href="about.html">ABOUT</a>
-    </nav>
+    <!-- 상단 헤더 -->
+    <header class="home-header">
+        <div class="home-logo">
+            <h1>DESSERT ARCHIVE</h1>
+            <p>A little archive of sweet moments.</p>
+        </div>
 
-    <section>
-        <p class="hero-label">SWEET MOMENTS, SAVED HERE</p>
-        <h2>Discover Your Sweet Moment</h2>
-        <p class="hero-description">
-            달콤한 디저트와 레시피를 기록하는 작은 아카이브
-        </p>    
+        <nav class="home-nav">
+            <a href="index.html" class="current">HOME</a>
+            <a href="gallery.html">RECIPE</a>
+            <a href="tools.html">BAKING TOOLS</a>
+            <a href="about.html">ABOUT</a>
+        </nav>
+    </header>
+
+    <!-- 메인 소개 영역 -->
+    <section class="home-hero">
+        <div class="hero-content">
+            <p class="hero-label">SWEET MOMENTS, SAVED HERE</p>
+            <h2>Discover Your<br>Sweet Moment</h2>
+            <p class="hero-description">
+                달콤한 디저트와 레시피를 기록하는<br>
+                나만의 작은 아카이브
+            </p>
+            <a href="gallery.html" class="hero-button">
+                EXPLORE RECIPES →
+            </a>
+        </div>
+        <p class="hero-side-text">BAKE · TASTE · REMEMBER</p>
     </section>
 
+    <!-- 오늘의 추천 디저트 -->
+    <section class="featured-section">
+        <div class="featured-heading">
+            <div>
+                <p class="featured-label">TODAY'S DESSERT</p>
+                <h2>Sweet Recommendations</h2>
+                <p class="featured-description">
+                    오늘의 달콤한 디저트를 만나보세요.
+                </p>
+            </div>
+            <a href="gallery.html" class="more-link">
+                VIEW ALL RECIPES →
+            </a>
+        </div>
+
+        <div id="featured-desserts" class="featured-list">
+            <!-- 추천 디저트가 여기에 표시됩니다. -->
+        </div>
+    </section>
+
+    <!-- 아카이브 소개 -->
+    <section class="home-bottom">
+        <p>BAKE YOUR OWN MOMENT</p>
+        <h2>Every dessert has a story.</h2>
+        <p>
+            좋아하는 디저트를 발견하고, 레시피를 기록하고,<br>
+            달콤한 순간을 오래 간직해 보세요.
+        </p>
+        <a href="gallery.html">FIND YOUR DESSERT →</a>
+    </section>
+
+    <!-- 추천 디저트 상세 팝업 -->
+    <div id="home-dessert-modal" class="dessert-modal">
+        <div class="modal-content">
+            <button id="home-close-modal" class="close-modal">×</button>
+            <div id="home-modal-detail"></div>
+        </div>
+    </div>
+
+    <footer class="home-footer">
+        <p>DESSERT ARCHIVE</p>
+        <span>Made with sweetness ♡</span>
+    </footer>
+
+    <script src="js/home.js"></script>
 </body>
 </html>
