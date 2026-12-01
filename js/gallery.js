@@ -74,15 +74,14 @@ fetch('/api/desserts')
                 const isFavorite = favorites.includes(Number(dessert.id));
 
                 card.innerHTML = `
-                    <button class="favorite-btn" type="button">
-                        ${isFavorite ? '♥' : '♡'}
-                    </button>
-                    <img src="${dessert.image}" alt="${dessert.name}">
-                    <h3>${dessert.name}</h3>
-                    <p>${dessert.category}</p>
-                    <p>${dessert.description}</p>
-                    <p>재료: ${dessert.ingredients.join(', ')}</p>
-                `;
+    <button class="favorite-btn" type="button">
+        ${isFavorite ? '♥' : '♡'}
+    </button>
+    <img src="${dessert.image}" alt="${dessert.name}">
+    <h3>${dessert.name}</h3>
+    <p>${dessert.category}</p>
+    <p>${dessert.description}</p>
+`;
 
                 // 하트 버튼 기능
                 const favoriteButton =
