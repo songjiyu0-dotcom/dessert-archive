@@ -2238,3 +2238,340 @@ body:has(.timer-section) #progress-fill {
     margin: 15px 0;
     border: 1px solid #EADBC8;
 }
+
+
+/* ==============================
+   MY ARCHIVE PAGE DESIGN UNIFICATION
+============================== */
+
+/* 전체 페이지 */
+body.records-body {
+    margin: 0;
+    background-color: #FAF7F1;
+    color: #5B4638;
+    font-family: Arial, sans-serif;
+}
+
+/* 상단 헤더 */
+.records-body .home-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+    padding: 22px 7%;
+    margin: 0;
+    border-bottom: 1px solid #E5DCD0;
+    background-color: #FAF7F1;
+}
+
+/* 로고 제목 */
+.records-body .home-logo h1 {
+    margin: 0;
+    color: #704B36;
+    text-align: left;
+    font-family: Arial, sans-serif;
+    font-size: 23px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+/* 로고 설명 */
+.records-body .home-logo p {
+    margin: 6px 0 0;
+    color: #A18B78;
+    font-size: 12px;
+    font-weight: normal;
+    letter-spacing: 1px;
+}
+
+/* 메뉴 */
+.records-body .home-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 27px;
+    justify-content: center;
+    padding: 0;
+    margin: 0;
+    border: none;
+}
+
+.records-body .home-nav a {
+    color: #806B58;
+    text-decoration: none;
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+    transition: color 0.2s;
+}
+
+.records-body .home-nav a:hover,
+.records-body .home-nav a.current {
+    color: #B17C56;
+}
+
+/* MY ARCHIVE 본문 너비 */
+.records-page {
+    max-width: 1000px;
+    margin: 0 auto 100px;
+    padding: 0 25px;
+}
+
+/* 소개 배너 */
+.records-page .records-hero {
+    width: 100vw;
+    position: relative;
+    left: 50%;
+    margin: 0 0 50px -50vw;
+    padding: 85px 20px 75px;
+    background-color: #F0E6D9;
+    border-radius: 0;
+    text-align: center;
+}
+
+/* 소개 제목 */
+.records-page .records-hero h2 {
+    margin: 0 0 20px;
+    color: #704B36;
+    font-family: Arial, sans-serif;
+    font-size: 42px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+/* 소개 설명 */
+.records-page .records-hero p {
+    margin: 0;
+    color: #806B58;
+    font-size: 15px;
+    font-weight: normal;
+    line-height: 2;
+}
+
+/* 모바일 */
+@media (max-width: 700px) {
+    .records-body .home-header {
+        flex-direction: column;
+        padding: 22px 15px;
+    }
+
+    .records-body .home-nav {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .records-page .records-hero {
+        padding: 65px 18px;
+    }
+
+    .records-page .records-hero h2 {
+        font-size: 30px;
+    }
+}
+/* MY ARCHIVE 상단 작은 영문 문구 */
+.records-page .records-hero .records-hero-label {
+    margin: 0 0 18px;
+    color: #A17B5D;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 4px;
+}
+
+/* ==============================
+   MY ARCHIVE STATISTICS POLISH
+============================== */
+
+.record-stats {
+    gap: 25px;
+    margin: 0 0 45px;
+}
+
+.stat-card {
+    padding: 35px 20px;
+    background: #FFFCF7;
+    border: 1px solid #EADBC8;
+    border-radius: 16px;
+    box-shadow: 0 5px 18px rgba(91, 70, 56, 0.06);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.stat-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 22px rgba(91, 70, 56, 0.1);
+}
+
+.stat-card h3 {
+    margin: 0 0 12px;
+    color: #A87955;
+    font-size: 38px;
+    font-weight: bold;
+}
+
+.stat-card p {
+    margin: 0;
+    color: #806B58;
+    font-size: 13px;
+    letter-spacing: 1px;
+}
+
+/* ==============================
+   MY ARCHIVE FORM POLISH
+============================== */
+
+.record-form-section {
+    padding: 40px;
+    background: #FFFCF7;
+    border: 1px solid #EADBC8;
+    border-radius: 18px;
+    box-shadow: 0 5px 20px rgba(91, 70, 56, 0.05);
+}
+
+.record-form-section h2,
+.record-list-section h2 {
+    font-size: 24px;
+    letter-spacing: 1px;
+}
+
+#record-form {
+    gap: 14px;
+}
+
+#record-form input[type="text"],
+#record-form input[type="date"],
+#record-form select,
+#record-form textarea {
+    padding: 14px 16px;
+    border: 1px solid #E5D8C8;
+    border-radius: 10px;
+    background: #FFFFFF;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+#record-form input:focus,
+#record-form select:focus,
+#record-form textarea:focus {
+    border-color: #B17C56;
+    box-shadow: 0 0 0 3px rgba(177, 124, 86, 0.12);
+}
+
+#record-form button {
+    padding: 16px;
+    margin-top: 20px;
+    border-radius: 10px;
+    background: #704B36;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+#record-form button:hover {
+    background: #A17B5D;
+    transform: translateY(-2px);
+}
+/* 기록 작성 박스 상단 여백 조정 */
+.record-form-section {
+    padding-top: 25px;
+}
+
+.record-form-section h2 {
+    margin-top: 0;
+    margin-bottom: 8px;
+}
+
+.record-form-section > p {
+    margin-top: 0;
+    margin-bottom: 22px;
+}
+
+/* ==============================
+   MY ARCHIVE SPACING UNIFICATION
+============================== */
+
+/* 본문 전체 */
+.records-page {
+    max-width: 1000px;
+    margin: 0 auto 90px;
+    padding: 0 25px;
+}
+
+/* 통계 영역 */
+.record-stats {
+    gap: 22px;
+    margin: 0 0 55px;
+}
+
+/* 기록 작성 영역 */
+.record-form-section {
+    padding: 30px 38px 38px;
+    margin-bottom: 60px;
+}
+
+/* 기록 목록 영역 */
+.record-list-section {
+    margin-top: 0;
+}
+
+/* 섹션 제목과 설명 간격 */
+.record-form-section h2,
+.record-list-section h2 {
+    margin-top: 0;
+    margin-bottom: 12px;
+}
+
+.record-form-section > p,
+.record-list-section > p {
+    margin-top: 0;
+    margin-bottom: 28px;
+}
+
+/* 기록 카드 간격 */
+#record-list {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    margin-top: 25px;
+}
+
+.record-card {
+    margin-bottom: 0;
+}
+
+/* 모바일 */
+@media (max-width: 600px) {
+    .records-page {
+        padding: 0 15px;
+    }
+
+    .record-form-section {
+        padding: 25px 20px;
+        margin-bottom: 40px;
+    }
+
+    .record-stats {
+        gap: 12px;
+        margin-bottom: 40px;
+    }
+}
+
+/* ==============================
+   MY ARCHIVE SECTION LABELS
+============================== */
+
+.archive-section-label {
+    margin: 0 0 12px !important;
+    color: #A17B5D;
+    font-size: 10px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    line-height: 1.5;
+}
+
+/* MY ARCHIVE 섹션 라벨 가운데 정렬 */
+.archive-section-label {
+    text-align: center;
+    width: 100%;
+}
+/* MY ARCHIVE 섹션 설명 가운데 정렬 */
+.record-form-section > p,
+.record-list-section > p {
+    text-align: center;
+}
