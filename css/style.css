@@ -140,3 +140,205 @@ body > p:last-child {
     border-radius: 10px;
     margin-bottom: 15px;
 }
+
+/* 디저트 상세 팝업 */
+.dessert-modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.modal-content {
+    background-color: #fffaf3;
+    width: 90%;
+    max-width: 550px;
+    max-height: 80vh;
+    overflow-y: auto;
+    padding: 30px;
+    border-radius: 15px;
+    position: relative;
+    text-align: center;
+}
+
+.modal-content img {
+    width: 100%;
+    max-height: 250px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.close-modal {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    border: none;
+    background: none;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+/* 카테고리 필터 버튼 */
+.category-filter {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 35px;
+}
+
+.filter-btn {
+    padding: 10px 24px;
+    border: 1px solid #d8c3ad;
+    border-radius: 25px;
+    background-color: #fffaf3;
+    color: #704b36;
+    font-size: 14px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.filter-btn:hover {
+    background-color: #eadbc8;
+}
+
+.filter-btn.active {
+    background-color: #704b36;
+    color: white;
+    border-color: #704b36;
+}
+
+/* 베이킹 타이머 페이지 */
+.timer-section {
+    max-width: 800px;
+    margin: 70px auto;
+    padding: 20px;
+    text-align: center;
+}
+
+.timer-section h2 {
+    margin-top: 0;
+    font-size: 32px;
+    color: #5c4033;
+}
+
+.timer-section > p {
+    color: #927B6A;
+    margin-bottom: 40px;
+}
+
+.timer-box {
+    max-width: 500px;
+    margin: 0 auto;
+    padding: 50px 30px;
+    background-color: #fffaf3;
+    border: 1px solid #eadbc8;
+    border-radius: 20px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+}
+
+#timer {
+    font-size: 64px;
+    font-weight: bold;
+    color: #704b36;
+    letter-spacing: 4px;
+    margin-bottom: 35px;
+}
+
+.timer-input {
+    margin-bottom: 30px;
+}
+
+.timer-input label {
+    display: block;
+    color: #806b58;
+    margin-bottom: 12px;
+}
+
+.timer-input input {
+    width: 100px;
+    padding: 10px;
+    border: 1px solid #d8c3ad;
+    border-radius: 8px;
+    background-color: white;
+    color: #4B3529;
+    font-size: 16px;
+    text-align: center;
+}
+
+.timer-buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.timer-buttons button {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 25px;
+    background-color: #704b36;
+    color: white;
+    font-size: 13px;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.timer-buttons button:hover {
+    background-color: #927B6A;
+}
+
+/* ABOUT 페이지 */
+.about-section {
+    max-width: 850px;
+    margin: 70px auto;
+    padding: 20px;
+    text-align: center;
+}
+
+.about-label {
+    color: #A88970;
+    font-size: 12px;
+    letter-spacing: 4px;
+    margin-bottom: 20px;
+}
+
+.about-section h2 {
+    color: #4B3529;
+    font-size: 36px;
+    margin: 0 0 25px;
+}
+
+.about-intro {
+    color: #806b58;
+    line-height: 1.9;
+    margin-bottom: 45px;
+}
+
+.about-card {
+    background-color: #fffaf3;
+    border: 1px solid #eadbc8;
+    border-radius: 15px;
+    padding: 30px;
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.about-card h3 {
+    color: #704b36;
+    font-size: 16px;
+    letter-spacing: 2px;
+    margin-top: 0;
+}
+
+.about-card p {
+    color: #806b58;
+    line-height: 1.8;
+}

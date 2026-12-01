@@ -1,0 +1,42 @@
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Baking Tools | Dessert Archive</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <h1>DESSERT ARCHIVE</h1>
+
+    <nav>
+        <a href="index.html">HOME</a>
+        <a href="gallery.html">RECIPE</a>
+        <a href="tools.html">BAKING TOOLS</a>
+        <a href="about.html">ABOUT</a>
+    </nav>
+
+    <section class="timer-section">
+        <h2>Baking Timer</h2>
+        <p>Set your time and enjoy baking!</p>
+
+        <div class="timer-box">
+            <div id="timer">05:00</div>
+
+            <div class="timer-input">
+                <label for="minutes">시간 설정 (분)</label>
+                <input type="number" id="minutes" value="5" min="1" max="99">
+            </div>
+
+            <div class="timer-buttons">
+                <button id="start-btn">START</button>
+                <button id="pause-btn">PAUSE</button>
+                <button id="reset-btn">RESET</button>
+            </div>
+        </div>
+    </section>
+
+    <script src="js/timer.js"></script>
+</body>
+</html>
