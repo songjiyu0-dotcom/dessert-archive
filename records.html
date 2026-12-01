@@ -7,17 +7,23 @@
     <title>My Baking Archive | Dessert Archive</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
-<body>
+<body class="records-body">
 
-    <h1>DESSERT ARCHIVE</h1>
+    <!-- 상단 헤더 -->
+    <header class="home-header">
+        <div class="home-logo">
+            <h1>DESSERT ARCHIVE</h1>
+            <p>A little archive of sweet moments.</p>
+        </div>
 
-    <nav>
-        <a href="index.html">HOME</a>
-        <a href="gallery.html">RECIPE</a>
-        <a href="tools.html">BAKING TOOLS</a>
-        <a href="records.html">MY ARCHIVE</a>
-        <a href="about.html">ABOUT</a>
-    </nav>
+        <nav class="home-nav">
+            <a href="index.html">HOME</a>
+            <a href="gallery.html">RECIPE</a>
+            <a href="tools.html">BAKING TOOLS</a>
+            <a href="records.html" class="current">MY ARCHIVE</a>
+            <a href="about.html">ABOUT</a>
+        </nav>
+    </header>
 
     <main class="records-page">
 
@@ -28,14 +34,14 @@
 
         <section class="record-stats">
             <div class="stat-card">
-            <h3 id="total-records">0</h3>
-            <p>총 베이킹 기록</p>
+                <h3 id="total-records">0</h3>
+                <p>총 베이킹 기록</p>
             </div>
 
-             <div class="stat-card">
-            <h3 id="again-records">0</h3>
-            <p>다시 만들고 싶은 디저트</p>
-             </div>
+            <div class="stat-card">
+                <h3 id="again-records">0</h3>
+                <p>다시 만들고 싶은 디저트</p>
+            </div>
         </section>
 
         <section class="record-form-section">
@@ -59,10 +65,10 @@
                     <option value="1">★☆☆☆☆</option>
                 </select>
 
-                
                 <label for="record-photo">나의 베이킹 사진</label>
                 <input type="file" id="record-photo" accept="image/*">
                 <div id="photo-preview"></div>
+
                 <label for="record-review">나만의 후기</label>
                 <textarea id="record-review"
                     placeholder="만들면서 느낀 점이나 다음에 개선하고 싶은 점을 적어보세요."
@@ -87,6 +93,13 @@
         </section>
 
     </main>
-<script src="js/records.js"></script>
+
+    <footer class="home-footer">
+        <p>DESSERT ARCHIVE</p>
+        <span>Made with sweetness ♡</span>
+    </footer>
+
+    <script src="js/records.js"></script>
 </body>
 </html>
+
